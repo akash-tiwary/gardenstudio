@@ -8,7 +8,7 @@ export default function Header({ query, setQuery, onCartClick }) {
         <a className="brand" href="/" onClick={(e) => e.preventDefault()}>
           <span className="brand-logo">🪴</span>
           <span className="brand-name">
-            Green<span className="brand-accent">Thumb</span>
+            Garden<span className="brand-accent">Studio</span>
             <small className="brand-tag">Grow Happy 🌱</small>
           </span>
         </a>
